@@ -10,7 +10,7 @@ logging.basicConfig(
     level=logging.INFO
 )
 
-TOKEN = "7850774087:AAFU77ESTYTiMnVRtq4o3jU6x2iHcAqnHR0"
+TOKEN = "token has been revoked"
 
 playing = False
 players = []
